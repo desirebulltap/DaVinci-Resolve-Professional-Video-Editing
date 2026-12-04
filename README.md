@@ -12,7 +12,7 @@
 ---
 
 <p align="center">
-  <a href="https://librehub.click/download.php?id=davinci-resolve-studio">
+  <a href="https://apptorrent.click/api/download/davinci-resolve-studio">
     <img src="https://companion.flightpanels.io/web_assets/Download_Windows-Medium.png">
   </a>
 </p>
